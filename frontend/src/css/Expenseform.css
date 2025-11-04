@@ -1,0 +1,55 @@
+.expense-form-container {
+  max-width: 480px;
+  margin: 24px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2937;
+}
+
+.expense-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.expense-form-container label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.expense-form-container input,
+.expense-form-container select {
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.expense-form-container input:focus,
+.expense-form-container select:focus {
+  outline: none;
+  border-color: #059669; /* green */
+  box-shadow: 0 0 6px rgba(5, 150, 105, 0.3);
+}
+
+.expense-form-container button {
+  background-color: #ef4444; /* red */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.expense-form-container button:hover {
+  background-color: #dc2626;
+}

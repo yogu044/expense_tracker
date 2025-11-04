@@ -1,0 +1,68 @@
+/* Container styling */
+.income-history-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  max-width: 100%;
+  overflow-x: auto;
+
+  margin-left: 220px; 
+}
+
+
+.income-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+.income-history-table thead {
+  background-color: #f0f9f7;
+  color: #0b2540;
+  font-weight: 700;
+  text-align: left;
+}
+
+.income-history-table th,
+.income-history-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.income-history-table tbody tr:hover {
+  background-color: #f7fdfa;
+  cursor: default;
+}
+
+.income-history-table tbody td {
+  font-weight: 500;
+}
+
+.income-history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.income-amount {
+  color: #059669;
+  font-weight: 700;
+}
+
+
+@media (max-width: 880px) {
+  .income-history-container {
+    margin-left: 0;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .income-history-table th,
+  .income-history-table td {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+}

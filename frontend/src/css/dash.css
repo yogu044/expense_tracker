@@ -1,0 +1,162 @@
+* { box-sizing: border-box; }
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f7fcfd;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.dashboard-main {
+  flex: 1;
+  margin-left: 220px; 
+  padding: 10px 26px;
+  min-height: -00vh;
+  transition: margin 0.3s ease;
+}
+
+
+.dashboard-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.2px;
+}
+
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 24px;
+  width: 100%;
+  align-items: start;
+}
+
+.left-column,
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.right-column > .sticky {
+  position: sticky;
+  top: 24px;
+}
+.right-column {
+  margin-top: -50px;
+}
+
+
+.charts-card,
+.chart-card,
+.recent-history-section,
+.overview-section,
+.stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  width: 100%;
+  margin: 0;
+}
+
+
+.charts-card .chart,
+.chart-card .chart {
+  height: 100%;
+  width: 100%;
+}
+
+
+.stats-container { display: flex; flex-direction: column; gap: 18px; }
+.stats-row { display: flex; gap: 12px; align-items: stretch; }
+
+.stat-card { display: flex; flex-direction: column; justify-content: center; padding: 14px 18px; border-radius: 10px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); }
+
+.stat-card h3 { margin: 0; font-size: 0.95rem; font-weight: 700; color: #0b2540; }
+.stat-card p { margin: 8px 0 0; font-size: 1.15rem; font-weight: 800; }
+
+.stat-card.income p { color: #059669; }
+.stat-card.expense p { color: #ef4444; }
+
+.stat-card.balance {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px 12px;
+  border-radius: 14px;
+}
+.stat-card.balance h3 { font-size: 1.05rem; text-decoration: underline; margin-bottom: 6px; }
+.stat-card.balance p { font-size: 3rem; color: #059669; margin: 0; line-height: 1; font-weight: 900; }
+
+.stats-row + .stat-card.balance { width: 100%; }
+
+.recent-history-section,
+.overview-section { border-radius: 8px; padding: 16px; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04); }
+
+
+
+.recent-list { display: flex; flex-direction: column; gap: 5px; }
+.recent-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 10px; border-radius: 10px; background: #f8fafc; box-shadow: 0 2px 8px rgba(2,6,23,0.02); }
+.recent-item .meta { display: flex; flex-direction: column; }
+.recent-item .meta .title { font-weight: 700; font-size: 0.95rem; }
+.recent-item .meta .date { font-size: 0.83rem; color: #64748b; margin-top: 4px; }
+.recent-item .amount { font-weight: 800; font-size: 0.98rem; min-width: 84px; text-align: right; }
+.recent-item .amount.positive { color: #059669; }
+.recent-item .amount.negative { color: #ef4444; }
+
+.pie-wrapper { width: 100%; min-height: 330px; display: flex; align-items: center; justify-content: center; }
+.pie-legend { margin-top: 8px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; font-size: 0.8rem; color: #334155; }
+
+.text-muted { color: #64748b; font-size: 0.9rem; }
+.center { text-align: center; }
+
+@media (max-width: 1100px) {
+  .dashboard-grid { grid-template-columns: 1.6fr 1fr; }
+  .stat-card.balance p { font-size: 2.4rem; }
+}
+
+@media (max-width: 880px) {
+  .dashboard-container { flex-direction: column; }
+  .sidebar { position: relative; width: 100%; transform: translateX(0); }
+  .dashboard-main { margin-left: 0; padding: 18px; }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .right-column { order: 2; }
+  .left-column { order: 1; }
+  .stat-card.balance p { font-size: 2rem; }
+  .charts-card { min-height: 260px; }
+  .overview-section { min-height: 260px; }
+}
+
+.recent-history-section,
+.overview-section {
+  margin-top: -10px; 
+}
+
+.sidebar-toggle-btn {
+  display: none;
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  background: #1e1e2f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 1100;
+}
+@media (max-width: 880px) {
+  .sidebar-toggle-btn { display: block; }
+}
+

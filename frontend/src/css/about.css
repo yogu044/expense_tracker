@@ -1,0 +1,99 @@
+.about-container {
+  position: relative; 
+  text-align: center;
+  padding: 50px;
+  color: #ffffff;
+  min-height: 100vh;
+  overflow: hidden; 
+  z-index: 0; 
+}
+
+.about-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../../../istockphoto-1357021263-612x612.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(px);
+  z-index: -1; 
+  pointer-events: none; 
+}
+
+.about-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* background: rgba(0,0,0,0.4);  */
+  z-index: 0;
+   pointer-events: none;
+}
+
+.about-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  position: relative; 
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  position: relative;
+  
+}
+
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+ 
+  flex-wrap: wrap;
+}
+
+.feature-card {
+ 
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 1; 
+   background: rgba(0,0,0,0.4); 
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.cta-buttons {
+  margin-top: 40px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: black;
+  color: white;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid black;
+  color: black;
+}
